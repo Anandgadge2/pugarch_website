@@ -18,6 +18,27 @@ const quickLinks = [
   { name: 'Contact Us', href: '#contact' },
 ];
 
+const isoCertifications = [
+  {
+    src: '/images/iso-9001-2015.png',
+    alt: 'ISO 9001:2015 Certified',
+    title: 'ISO 9001:2015',
+    subtitle: 'Quality Management',
+  },
+  {
+    src: '/images/iso-20000-1-2018.png',
+    alt: 'ISO/IEC 20000-1:2018 Certified',
+    title: 'ISO/IEC 20000-1:2018',
+    subtitle: 'IT Service Management',
+  },
+  {
+    src: '/images/iso-27001-2022.png',
+    alt: 'ISO/IEC 27001:2022 Certified',
+    title: 'ISO/IEC 27001:2022',
+    subtitle: 'Information Security',
+  },
+];
+
 export default function Footer() {
   return (
     <footer className="bg-black text-white px-6 py-8 relative border-t border-white/20">
@@ -132,8 +153,37 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Copyright and Disclaimer */}
+        {/* ISO Certifications */}
         <div className="mt-8 pt-6 border-t border-white/10">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-6">
+            <p className="text-xs uppercase tracking-widest text-gray-400 font-semibold">
+              Certifications &amp; Standards
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-5">
+              {isoCertifications.map((cert) => (
+                <div
+                  key={cert.title}
+                  className="flex items-center gap-4 px-4 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/60 hover:bg-purple-500/5 transition-all duration-300"
+                >
+                  <div className="w-20 h-20 rounded-lg bg-white p-1.5 flex items-center justify-center shrink-0 shadow-sm">
+                    <img
+                      src={cert.src}
+                      alt={cert.alt}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div className="text-left leading-snug">
+                    <p className="text-sm font-semibold text-white">{cert.title}</p>
+                    <p className="text-xs text-gray-400">{cert.subtitle}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Copyright and Disclaimer */}
+        <div className="mt-6 pt-6 border-t border-white/10">
           <div className="text-center space-y-2">
             <p className="text-sm text-gray-400">
               © {new Date().getFullYear()} PugArch Technology Pvt Ltd. All rights reserved.
