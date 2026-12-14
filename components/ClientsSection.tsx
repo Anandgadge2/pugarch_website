@@ -100,7 +100,18 @@ const ClientsSection = () => {
     '/images/cl22.png',
     '/images/cl23.png',
     '/images/cl24.png',
-  
+    '/images/cl25.jpeg',
+    '/images/cl26.jpeg',
+    '/images/cl27.jpeg',
+    '/images/cl28.jpeg',
+    '/images/cl29.jpeg',
+    '/images/cl30.jpeg',
+    '/images/cl31.jpeg',
+    '/images/cl32.jpeg',
+    '/images/cl33.jpeg',
+    '/images/cl34.jpeg',
+    '/images/cl35.jpeg',
+    '/images/cl36.jpeg',
   ] 
 
 
