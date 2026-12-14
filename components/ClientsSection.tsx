@@ -81,23 +81,14 @@ const IndustryGrid = ({ logos }: { logos: string[] }) => {
 
 const ClientsSection = () => {
   const clientLogos = [
-    '/images/cl2.png',
-    '/images/cl3.png',
-    '/images/cl5.png',
     '/images/cl6.png',
-    '/images/cl7.png',
-    '/images/cl9.png',
     '/images/cl10.png',
     '/images/cl11.jpg',
     '/images/cl12.png',
     '/images/cl13.jpg',
     '/images/cl15.jpg',
     '/images/cl16.png',
-    '/images/cl18.png',
-    '/images/cl19.png',
-    '/images/cl20.png',
     '/images/cl21.png',
-    '/images/cl22.png',
     '/images/cl23.png',
     '/images/cl24.png',
     '/images/cl25.jpeg',
